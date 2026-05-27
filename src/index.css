@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white font-sans text-slate-700 antialiased;
+  }
+
+  ::selection {
+    @apply bg-honey text-ink;
+  }
+}
+
+@layer components {
+  .section-shell {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-kicker {
+    @apply text-sm font-bold uppercase text-aqua-600;
+  }
+
+  .section-title {
+    @apply mt-3 text-3xl font-black leading-tight text-ink sm:text-4xl;
+  }
+
+  .section-copy {
+    @apply mt-4 max-w-2xl text-base leading-7 text-slate-600;
+  }
+
+  .primary-button {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-aqua-600 px-5 py-3 text-sm font-bold text-white shadow-card transition duration-300 hover:-translate-y-0.5 hover:bg-aqua-500 hover:shadow-soft focus:outline-none focus:ring-4 focus:ring-aqua-100;
+  }
+
+  .secondary-button {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-aqua-100 bg-white px-5 py-3 text-sm font-bold text-aqua-600 shadow-sm transition duration-300 hover:-translate-y-0.5 hover:border-aqua-500 hover:shadow-card focus:outline-none focus:ring-4 focus:ring-aqua-100;
+  }
+}
